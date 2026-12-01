@@ -6,7 +6,8 @@
 
 - `nawy.to/app` → `https://nawy.app/`
 - `nawy.to/note` (و`/notes`) → `https://inawy.github.io/nawy-notes/`
-- `nawy.to/focus` → `https://inawy.github.io/nawy-focus/`
+- `nawy.to/focus` → `https://tarkeez.nawy.app/`
+- `nawy.to/ada` (و`/habit`) → `https://ada.nawy.app/`
 - `nawy.to/game` → `https://nawy.app/game`
 - `nawy.to/do` (و`/todo`) → `https://do.nawy.app/`
 - `nawy.to/today` → قريبًا

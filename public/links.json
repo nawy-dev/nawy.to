@@ -17,7 +17,7 @@
     "status": "active"
   },
   "focus": {
-    "url": "https://inawy.github.io/nawy-focus/",
+    "url": "https://tarkeez.nawy.app/",
     "label": "ناوي فوكس",
     "description": "جلسة تركيز بسيطة، محلية أولاً",
     "cta": "ابدأ التركيز",
@@ -39,6 +39,15 @@
     "cta": "روح حقق نيتك",
     "keywords": ["دو", "حقق", "إنجاز", "عمل", "مهام", "نية", "todo", "to-do", "do"],
     "aliases": ["todo"],
+    "status": "active"
+  },
+  "ada": {
+    "url": "https://ada.nawy.app/",
+    "label": "ناوي عادة",
+    "description": "عاداتك اليومية بهدوء، على جهازك",
+    "cta": "تابع عاداتك",
+    "keywords": ["عادة", "عادات", "التزام", "habit", "habits", "ada"],
+    "aliases": ["habit"],
     "status": "active"
   },
   "today": {
