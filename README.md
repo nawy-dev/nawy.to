@@ -5,7 +5,7 @@
 ## Routes
 
 - `nawy.to/app` → `https://nawy.app/`
-- `nawy.to/note` (و`/notes`) → `https://nawy-dev.github.io/nawy-notes/`
+- `nawy.to/note` (و`/notes`) → `https://note.nawy.app/`
 - `nawy.to/focus` → `https://tarkeez.nawy.app/`
 - `nawy.to/ada` (و`/habit`) → `https://ada.nawy.app/`
 - `nawy.to/game` → `https://nawy.app/game`
