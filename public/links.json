@@ -16,12 +16,13 @@
     "aliases": ["notes"],
     "status": "active"
   },
-  "focus": {
+  "tarkeez": {
     "url": "https://tarkeez.nawy.app/",
-    "label": "ناوي فوكس",
+    "label": "ناوي تركيز",
     "description": "جلسة تركيز بسيطة، محلية أولاً",
     "cta": "ابدأ التركيز",
-    "keywords": ["فوكس", "تركيز", "مؤقت", "بومودورو", "focus", "timer", "pomodoro"],
+    "keywords": ["تركيز", "فوكس", "مؤقت", "بومودورو", "tarkeez", "focus", "timer", "pomodoro"],
+    "aliases": ["focus"],
     "status": "active"
   },
   "game": {
