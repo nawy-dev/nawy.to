@@ -50,12 +50,13 @@
     "aliases": ["habit"],
     "status": "active"
   },
-  "today": {
-    "url": "https://nawy.to/today",
-    "label": "ناوي توداي",
-    "description": "يومك مع ناوي، ببساطة",
-    "cta": "شوف يومك",
-    "keywords": ["اليوم", "يومي", "توداي", "today", "calendar"],
-    "status": "coming-soon"
+  "taqweem": {
+    "url": "https://taqweem.nawy.app/",
+    "label": "ناوي تقويم",
+    "description": "يومك بطريقتك",
+    "cta": "افتح تقويمك",
+    "keywords": ["تقويم", "مواعيد", "اليوم", "يومي", "توداي", "taqweem", "today", "calendar"],
+    "aliases": ["today", "calendar"],
+    "status": "active"
   }
 }

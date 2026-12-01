@@ -10,7 +10,7 @@
 - `nawy.to/ada` (و`/habit`) → `https://ada.nawy.app/`
 - `nawy.to/game` → `https://nawy.app/game`
 - `nawy.to/do` (و`/todo`) → `https://todo.nawy.app/`
-- `nawy.to/today` → قريبًا
+- `nawy.to/taqweem` (و`/today` و`/calendar`) → `https://taqweem.nawy.app/`
 
 المسارات تُدار من `public/links.json`، ولا توجد صفحة HTML منفصلة لكل slug.
 
